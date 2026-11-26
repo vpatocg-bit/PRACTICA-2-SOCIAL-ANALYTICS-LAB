@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "titulo": "Incrementar el reconocimiento de marca (Brand Awareness)",
+    "descripcion": "Maximizar la visibilidad y exposición ante nuevos usuarios de Riobamba y turistas que viajan hacia la Sierra Centro.",
+    "problema_tipo": "Falta de recordación y alcance limitado en público nuevo en tránsito hacia el Chimborazo.",
+    "pregunta_sugerida": "¿Qué plataforma y formatos ofrecen el mayor volumen de personas únicas alcanzadas y frecuencia óptima sin saturar a la audiencia?",
+    "hipotesis_tipo": "TikTok y los Reels de Instagram generan al menos un 100% más de alcance orgánico por publicación que las imágenes estáticas de Facebook.",
+    "variables_necesarias": ["alcance", "impresiones", "frecuencia", "reproducciones_video"],
+    "kpis_prioritarios": ["Alcance Único Orgánico", "Impresiones Totales", "Frecuencia Media de Exposición", "Reproducciones de Video"]
+  },
+  {
+    "id": 2,
+    "titulo": "Mejorar el engagement y la calidad de la interacción",
+    "descripcion": "Elevar la calidad de la conversación, guardados y lealtad comunitaria en torno a los dulces tradicionales.",
+    "problema_tipo": "Interacción superficial centrada en likes sin comentarios sustantivos ni guardados de recetas.",
+    "pregunta_sugerida": "¿Qué temáticas de contenido generan mayor tasa de engagement por alcance (ERR) y porcentaje de guardados en Instagram y Facebook?",
+    "hipotesis_tipo": "Los contenidos que muestran el proceso artesanal en pailas de cobre logran un ERR superior al 6% frente a un ERR menor a 3% en promociones directas.",
+    "variables_necesarias": ["interacciones_totales", "alcance", "guardados", "comentarios", "compartidos"],
+    "kpis_prioritarios": ["Tasa de Engagement por Alcance (ERR)", "Ratio Guardados/Alcance", "Interacciones por Publicación", "Comentarios de Valor"]
+  },
+  {
+    "id": 3,
+    "titulo": "Aumentar el crecimiento neto de seguidores",
+    "descripcion": "Acelerar la captación de comunidad cualificada en canales clave reduciendo la tasa de deserción (unfollows).",
+    "problema_tipo": "Crecimiento estancado en Facebook y alta volatilidad de seguidores en TikTok.",
+    "pregunta_sugerida": "¿Cuál es la tasa de retención neta y la eficiencia de conversión de visitantes del perfil en nuevos seguidores permanentes?",
+    "hipotesis_tipo": "Instagram presenta la mayor tasa de crecimiento neto sostenido (+7.5%) y menor deserción relativa frente a TikTok y Facebook.",
+    "variables_necesarias": ["seguidores_inicio", "seguidores_nuevos", "seguidores_perdidos", "seguidores_fin", "visitas_perfil"],
+    "kpis_prioritarios": ["Crecimiento Neto Porcentual de Seguidores", "Tasa de Deserción", "Ratio Nuevos Seguidores / Visitas Perfil", "Seguidores Netos por Post"]
+  },
+  {
+    "id": 4,
+    "titulo": "Generar tráfico hacia el catálogo digital",
+    "descripcion": "Dirigir a los usuarios desde las publicaciones e historias hacia el enlace de la biografía y catálogo online.",
+    "problema_tipo": "Punto de fuga entre la visualización pasiva de publicaciones y el clic efectivo hacia el catálogo.",
+    "pregunta_sugerida": "¿Qué formatos y llamados a la acción obtienen el mayor CTR relativo hacia el enlace del catálogo en bio?",
+    "hipotesis_tipo": "Las historias de Instagram y los carruseles con llamada a la acción logran un CTR 3 veces superior al de los videos de TikTok.",
+    "variables_necesarias": ["clics_enlace", "impresiones", "alcance", "visitas_perfil"],
+    "kpis_prioritarios": ["CTR sobre Impresiones", "Ratio Clics/Alcance", "Visitas al Perfil Social", "Tasa de Tráfico a Catálogo"]
+  },
+  {
+    "id": 5,
+    "titulo": "Incrementar las consultas comerciales (WhatsApp Leads)",
+    "descripcion": "Estimular pedidos concretos de cajas turísticas y pedidos corporativos vía WhatsApp Business.",
+    "problema_tipo": "Baja conversión comercial relativa pese al volumen de interacciones en redes.",
+    "pregunta_sugerida": "¿Qué red social genera el menor costo de oportunidad y la mayor tasa de conversión de clics a consultas efectivas de WhatsApp?",
+    "hipotesis_tipo": "Instagram y Facebook generan más del 80% de las consultas comerciales y cierres de pedidos, mientras TikTok solo aporta el 13%.",
+    "variables_necesarias": ["clics_whatsapp", "consultas_comerciales", "pedidos_cerrados", "clics_enlace"],
+    "kpis_prioritarios": ["Tasa de Conversión a Consulta WhatsApp", "Tasa de Cierre de Pedidos", "Valor Comercial por Clic", "Pedidos Atribuibles"]
+  },
+  {
+    "id": 6,
+    "titulo": "Mejorar el rendimiento de videos y formatos dinámicos",
+    "descripcion": "Optimizar la retención y alcance de Reels y TikToks mostrando la preparación en pailas de bronce.",
+    "problema_tipo": "Abandono temprano de los videos en los primeros 3 segundos y baja tasa de finalización.",
+    "pregunta_sugerida": "¿Cómo impacta la duración y el gancho inicial del video en la retención promedio y las reproducciones completas?",
+    "hipotesis_tipo": "Los videos de menos de 25 segundos con gancho visual de degustación en los primeros 3 segundos superan el 45% de finalización.",
+    "variables_necesarias": ["reproducciones_video", "impresiones", "interacciones_totales", "alcance"],
+    "kpis_prioritarios": ["Reproducciones Totales de Video", "Tasa de Finalización (Completion Rate)", "Interacciones por Video View", "Alcance Audiovisual"]
+  }
+]

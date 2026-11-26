@@ -1,0 +1,116 @@
+[
+  {
+    "id": "comp_1",
+    "nombre": "Dulces de la Sierra",
+    "tipo": "Líder tradicional en Facebook y terminales terrestres",
+    "ubicacion": "Riobamba / Ambato",
+    "antiguedad_anios": 22,
+    "metricas_publicas": {
+      "Facebook": {
+        "seguidores": 14200,
+        "publicaciones_mes": 48,
+        "interacciones_mes": 1150,
+        "interacciones_promedio_post": 23.96,
+        "er_publico_seguidores_pct": 0.17,
+        "formato_dominante": "Imágenes estáticas con texto de precios y promociones",
+        "frecuencia_semanal": "11-12 posts por semana"
+      },
+      "Instagram": {
+        "seguidores": 5600,
+        "publicaciones_mes": 32,
+        "interacciones_mes": 890,
+        "interacciones_promedio_post": 27.81,
+        "er_publico_seguidores_pct": 0.50,
+        "formato_dominante": "Fotos de productos en mostrador",
+        "frecuencia_semanal": "7-8 posts por semana"
+      },
+      "TikTok": {
+        "seguidores": 2100,
+        "publicaciones_mes": 12,
+        "interacciones_mes": 920,
+        "interacciones_promedio_post": 76.67,
+        "er_publico_seguidores_pct": 3.65,
+        "formato_dominante": "Videos grabados en vertical sin edición",
+        "frecuencia_semanal": "2-3 videos por semana"
+      }
+    },
+    "fortalezas": "Fuerte recordación de marca histórica en familias adultas y amplia presencia física.",
+    "debilidades": "Tasa de interacción relativa muy baja en Facebook, contenidos planos y escasa conexión con turistas jóvenes."
+  },
+  {
+    "id": "comp_2",
+    "nombre": "Tradición Andina",
+    "tipo": "Boutique gastronómica premium de dulces y conservas",
+    "ubicacion": "Riobamba (Centro Histórico)",
+    "antiguedad_anios": 6,
+    "metricas_publicas": {
+      "Facebook": {
+        "seguidores": 3100,
+        "publicaciones_mes": 18,
+        "interacciones_mes": 290,
+        "interacciones_promedio_post": 16.11,
+        "er_publico_seguidores_pct": 0.52,
+        "formato_dominante": "Enlaces compartidos a artículos y eventos culturales",
+        "frecuencia_semanal": "4 posts por semana"
+      },
+      "Instagram": {
+        "seguidores": 11800,
+        "publicaciones_mes": 54,
+        "interacciones_mes": 3420,
+        "interacciones_promedio_post": 63.33,
+        "er_publico_seguidores_pct": 0.54,
+        "formato_dominante": "Carruseles de recetas y fotografía culinaria estética de alta gama",
+        "frecuencia_semanal": "12-14 posts por semana"
+      },
+      "TikTok": {
+        "seguidores": 4300,
+        "publicaciones_mes": 26,
+        "interacciones_mes": 2850,
+        "interacciones_promedio_post": 109.62,
+        "er_publico_seguidores_pct": 2.55,
+        "formato_dominante": "Tips gourmet y maridajes con queso",
+        "frecuencia_semanal": "6 videos por semana"
+      }
+    },
+    "fortalezas": "Excelente identidad visual y fotografía en Instagram, comunidad gourmet fiel dispuesta a pagar precios altos.",
+    "debilidades": "Volumen de mercado reducido por ticket alto y nula presencia comercial en Facebook para turistas de paso."
+  },
+  {
+    "id": "comp_3",
+    "nombre": "Sabores del Chimborazo",
+    "tipo": "Marca de turismo experiencial y viralidad en redes",
+    "ubicacion": "Guano / Riobamba",
+    "antiguedad_anios": 3,
+    "metricas_publicas": {
+      "Facebook": {
+        "seguidores": 2400,
+        "publicaciones_mes": 14,
+        "interacciones_mes": 180,
+        "interacciones_promedio_post": 12.86,
+        "er_publico_seguidores_pct": 0.54,
+        "formato_dominante": "Transmisiones en vivo esporádicas de ferias cantonales",
+        "frecuencia_semanal": "3 posts por semana"
+      },
+      "Instagram": {
+        "seguidores": 4900,
+        "publicaciones_mes": 28,
+        "interacciones_mes": 1050,
+        "interacciones_promedio_post": 37.50,
+        "er_publico_seguidores_pct": 0.77,
+        "formato_dominante": "Reels de paisajes andinos y degustación en ruta",
+        "frecuencia_semanal": "6-7 posts por semana"
+      },
+      "TikTok": {
+        "seguidores": 18500,
+        "publicaciones_mes": 62,
+        "interacciones_mes": 14200,
+        "interacciones_promedio_post": 229.03,
+        "er_publico_seguidores_pct": 1.24,
+        "formato_dominante": "Trends, humor andino, retos con turistas y recetas virales",
+        "frecuencia_semanal": "14-16 videos por semana"
+      }
+    },
+    "fortalezas": "Dominio masivo del algoritmo de TikTok y alto alcance en audiencias jóvenes de todo el país.",
+    "debilidades": "Comunidad sumamente volátil, baja tasa de conversión a compras locales y desarticulación del canal de WhatsApp."
+  }
+]

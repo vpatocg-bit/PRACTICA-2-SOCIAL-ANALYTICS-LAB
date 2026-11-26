@@ -1,0 +1,136 @@
+{
+  "version": "2.0",
+  "descripcion": "Glosario semántico y reglas de evaluación contextual para SOCIAL ANALYTICS LAB",
+  "categorias": {
+    "alcance": {
+      "termino_principal": "Alcance",
+      "sinonimos": [
+        "cuentas alcanzadas",
+        "personas unicas",
+        "usuarios unicos",
+        "alcance organico",
+        "cobertura de audiencia",
+        "reach",
+        "exposicion unica"
+      ],
+      "contexto_valido": ["visibilidad", "audiencia", "personas", "cuentas", "usuarios"],
+      "peso_pertinencia": 1.0
+    },
+    "impresiones": {
+      "termino_principal": "Impresiones",
+      "sinonimos": [
+        "visualizaciones totales",
+        "veces mostrado",
+        "frecuencia de visualizacion",
+        "impactos publicitarios",
+        "impresiones brutas",
+        "exposiciones totales"
+      ],
+      "contexto_valido": ["frecuencia", "repeticion", "volumen", "exposicion"],
+      "peso_pertinencia": 1.0
+    },
+    "engagement": {
+      "termino_principal": "Engagement",
+      "sinonimos": [
+        "interaccion",
+        "participacion",
+        "tasa de engagement",
+        "tasa de interaccion",
+        "err",
+        "compromiso de audiencia",
+        "me gusta",
+        "comentarios",
+        "compartidos",
+        "guardados"
+      ],
+      "contexto_valido": ["calidad", "reaccion", "vinculo", "comunidad", "tasa"],
+      "peso_pertinencia": 1.2
+    },
+    "crecimiento": {
+      "termino_principal": "Crecimiento de Comunidad",
+      "sinonimos": [
+        "variacion porcentual",
+        "incremento de comunidad",
+        "nuevos seguidores",
+        "crecimiento neto",
+        "tasa de crecimiento",
+        "retencion de seguidores",
+        "desercion",
+        "unfollows"
+      ],
+      "contexto_valido": ["base", "comunidad", "seguidores", "adquisicion", "retencion"],
+      "peso_pertinencia": 1.0
+    },
+    "ctr": {
+      "termino_principal": "CTR (Click-Through Rate)",
+      "sinonimos": [
+        "tasa de clics",
+        "porcentaje de clics",
+        "ratio de clics",
+        "clic en enlace",
+        "trafico al catalogo",
+        "click through"
+      ],
+      "contexto_valido": ["enlace", "catalogo", "visitas", "trafico", "biografia"],
+      "peso_pertinencia": 1.0
+    },
+    "conversion": {
+      "termino_principal": "Conversión Comercial",
+      "sinonimos": [
+        "accion objetivo",
+        "consultas comerciales",
+        "pedidos cerrados",
+        "leads",
+        "prospectos",
+        "cierre de ventas",
+        "mensajes de whatsapp",
+        "tasa de conversion",
+        "ventas atribuibles"
+      ],
+      "contexto_valido": ["whatsapp", "pedidos", "ventas", "consultas", "cierre"],
+      "peso_pertinencia": 1.2
+    },
+    "benchmarking": {
+      "termino_principal": "Benchmarking Competitivo",
+      "sinonimos": [
+        "comparacion competitiva",
+        "analisis de competidores",
+        "cuota de interaccion",
+        "metricas publicas equivalentes",
+        "posicion relativa",
+        "brecha competitiva"
+      ],
+      "contexto_valido": ["competencia", "competidores", "dulces de la sierra", "tradicion andina", "sabores del chimborazo"],
+      "peso_pertinencia": 1.0
+    },
+    "rendimiento_audiovisual": {
+      "termino_principal": "Rendimiento Audiovisual",
+      "sinonimos": [
+        "reproducciones de video",
+        "video views",
+        "tasa de finalizacion",
+        "completion rate",
+        "retencion de video",
+        "reels",
+        "tiktoks",
+        "formato vertical"
+      ],
+      "contexto_valido": ["reels", "tiktok", "video", "retencion", "formato"],
+      "peso_pertinencia": 1.0
+    }
+  },
+  "reglas_evaluacion": {
+    "min_palabras_interpretacion": 25,
+    "max_repeticion_palabra_pct": 0.18,
+    "penalizacion_texto_repetitivo": 0.5,
+    "penalizacion_texto_irrelevante": 0.0,
+    "umbral_ambiguedad_revision_docente": 0.65,
+    "criterios_componentes": {
+      "conceptos_tecnicos": 0.15,
+      "indicadores_pertinentes": 0.20,
+      "evidencia_numerica": 0.25,
+      "interpretacion_coherente": 0.25,
+      "decision_fundamentada": 0.15
+    }
+  }
+}
